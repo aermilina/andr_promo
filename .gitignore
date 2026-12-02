@@ -1,0 +1,5 @@
+.DS_Store
+.staticrypt.json
+src/
+dist/
+encrypted/
